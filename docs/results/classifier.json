@@ -1,0 +1,99 @@
+{
+ "status": "synthetic prototype: retrain on the filmed people (make train)",
+ "windows": {
+  "train": 1489,
+  "validation": 334,
+  "test": 327
+ },
+ "l2_C": 1.0,
+ "temperature": 0.7,
+ "test_accuracy": 0.981651376146789,
+ "test_macro_f1": 0.9806534823953817,
+ "test_ece_raw": 0.028635335554363404,
+ "test_ece_calibrated": 0.007020574269404865,
+ "confusion": {
+  "labels": [
+   "squat",
+   "dips",
+   "jump_squat",
+   "rest"
+  ],
+  "rows_true": [
+   [
+    64,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    82,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    52,
+    0
+   ],
+   [
+    0,
+    3,
+    1,
+    123
+   ]
+  ]
+ },
+ "weights": {
+  "squat": {
+   "knee_min": 0.06837214975330878,
+   "knee_range": -0.13977967573614625,
+   "elbow_min": 0.07616284105775016,
+   "elbow_range": -0.2363277643406009,
+   "hip_angle_range": 0.07013755495075534,
+   "trunk_mean": 0.9012816893773141,
+   "hip_y_range": 0.5536654549544142,
+   "shoulder_y_range": 1.7327539931927742,
+   "ankle_y_range": -4.946630307679638,
+   "wrist_shoulder_mean": -0.6138108193220615
+  },
+  "dips": {
+   "knee_min": 0.14063087332681182,
+   "knee_range": -1.4733195476981804,
+   "elbow_min": 0.8992095479625097,
+   "elbow_range": 0.671049526649901,
+   "hip_angle_range": -1.008999418698793,
+   "trunk_mean": 1.235956933982388,
+   "hip_y_range": -1.6987289075681296,
+   "shoulder_y_range": 0.9073216705484832,
+   "ankle_y_range": 2.3767816080561457,
+   "wrist_shoulder_mean": 0.879115702232606
+  },
+  "jump_squat": {
+   "knee_min": 0.11773013501158615,
+   "knee_range": 0.024272552184428784,
+   "elbow_min": -0.2703505290877865,
+   "elbow_range": -0.0479804062107655,
+   "hip_angle_range": 1.1513882246817988,
+   "trunk_mean": -0.7101593146626616,
+   "hip_y_range": 2.3560976310620925,
+   "shoulder_y_range": 1.9083142381965843,
+   "ankle_y_range": 0.9573824803261312,
+   "wrist_shoulder_mean": -0.44446496113949946
+  },
+  "rest": {
+   "knee_min": -0.3267331580917071,
+   "knee_range": 1.5888266712498966,
+   "elbow_min": -0.705021859932476,
+   "elbow_range": -0.3867413560985361,
+   "hip_angle_range": -0.2125263609337642,
+   "trunk_mean": -1.4270793086970393,
+   "hip_y_range": -1.2110341784483785,
+   "shoulder_y_range": -4.548389901937843,
+   "ankle_y_range": 1.612466219297355,
+   "wrist_shoulder_mean": 0.17916007822895338
+  }
+ },
+ "real_recordings": {}
+}

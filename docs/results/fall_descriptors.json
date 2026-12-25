@@ -1,0 +1,618 @@
+{
+ "clips": [
+  {
+   "clip": "adl-01",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-02",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-03",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-04",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-05",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-06",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-07",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-08",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-09",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-10",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-11",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-12",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-13",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-14",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-15",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-16",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-17",
+   "fall": false,
+   "detected": true,
+   "peak_vy": 1.4492803719135798,
+   "decel": 2.392839025534569,
+   "ellipse_deg": 60.31824853876765
+  },
+  {
+   "clip": "adl-18",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-19",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-20",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-21",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-22",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-23",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-24",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-25",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-26",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-27",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-28",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-29",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-30",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-31",
+   "fall": false,
+   "detected": true,
+   "peak_vy": 1.5624729533130879,
+   "decel": 2.2309042196172664,
+   "ellipse_deg": 63.49159001080102
+  },
+  {
+   "clip": "adl-32",
+   "fall": false,
+   "detected": true,
+   "peak_vy": 1.7183325274166628,
+   "decel": 4.299265552524271,
+   "ellipse_deg": 85.15379371241676
+  },
+  {
+   "clip": "adl-33",
+   "fall": false,
+   "detected": true,
+   "peak_vy": 1.7005658842173261,
+   "decel": 1.9856373522116815,
+   "ellipse_deg": 57.414475765985685
+  },
+  {
+   "clip": "adl-34",
+   "fall": false,
+   "detected": true,
+   "peak_vy": 1.2268351923484109,
+   "decel": 1.643867544829558,
+   "ellipse_deg": 87.39875931259444
+  },
+  {
+   "clip": "adl-35",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-36",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-37",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "adl-38",
+   "fall": false,
+   "detected": true,
+   "peak_vy": 1.2878325006087081,
+   "decel": 2.818504539683036,
+   "ellipse_deg": 22.15596134471141
+  },
+  {
+   "clip": "adl-39",
+   "fall": false,
+   "detected": true,
+   "peak_vy": 1.5679934636094526,
+   "decel": 3.1166132874816617,
+   "ellipse_deg": 20.46936191932576
+  },
+  {
+   "clip": "adl-40",
+   "fall": false,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "fall-01",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.874736583596093,
+   "decel": 2.201059696540515,
+   "ellipse_deg": 68.20217781119565
+  },
+  {
+   "clip": "fall-02",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.8502114815650426,
+   "decel": 2.9570060816973736,
+   "ellipse_deg": 79.3375953301806
+  },
+  {
+   "clip": "fall-03",
+   "fall": true,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "fall-04",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.9976175250955934,
+   "decel": 3.157052650006564,
+   "ellipse_deg": 72.45293330815771
+  },
+  {
+   "clip": "fall-05",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 3.4554998817277762,
+   "decel": 6.16118824093385,
+   "ellipse_deg": 84.48315992818598
+  },
+  {
+   "clip": "fall-06",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.2062263427213802,
+   "decel": 3.8218013525645755,
+   "ellipse_deg": 74.06678877940259
+  },
+  {
+   "clip": "fall-07",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.6710755649452331,
+   "decel": 3.3719588198339974,
+   "ellipse_deg": 78.87246081991943
+  },
+  {
+   "clip": "fall-08",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.0742046728653807,
+   "decel": 4.161128296352206,
+   "ellipse_deg": 75.52389677179985
+  },
+  {
+   "clip": "fall-09",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.7574445007810136,
+   "decel": 4.0683773467257485,
+   "ellipse_deg": 72.83784399665831
+  },
+  {
+   "clip": "fall-10",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.4010227336326406,
+   "decel": 3.9126698335873553,
+   "ellipse_deg": 79.24762507952605
+  },
+  {
+   "clip": "fall-11",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.4407481642187008,
+   "decel": 2.0030124763418686,
+   "ellipse_deg": 58.22032695332853
+  },
+  {
+   "clip": "fall-12",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.2359745565949263,
+   "decel": 5.896656277109858,
+   "ellipse_deg": 71.5086369908002
+  },
+  {
+   "clip": "fall-13",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.883401709930238,
+   "decel": 8.465935256153363,
+   "ellipse_deg": 5.872575546083444
+  },
+  {
+   "clip": "fall-14",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.7511107852526562,
+   "decel": 4.681627361941735,
+   "ellipse_deg": 87.4108171250474
+  },
+  {
+   "clip": "fall-15",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 5.349965331621492,
+   "decel": 14.276052547515706,
+   "ellipse_deg": 59.788656867129475
+  },
+  {
+   "clip": "fall-16",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.9679848782489595,
+   "decel": 4.31848913223955,
+   "ellipse_deg": 84.93900695536242
+  },
+  {
+   "clip": "fall-17",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 3.4689212380256,
+   "decel": 6.883965844278778,
+   "ellipse_deg": 48.88870682869015
+  },
+  {
+   "clip": "fall-18",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.197322283575279,
+   "decel": null,
+   "ellipse_deg": 84.81908177296832
+  },
+  {
+   "clip": "fall-19",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.921209111613114,
+   "decel": null,
+   "ellipse_deg": 33.38055193892401
+  },
+  {
+   "clip": "fall-20",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 1.8352762278097525,
+   "decel": 6.018585083763354,
+   "ellipse_deg": 62.15532563690077
+  },
+  {
+   "clip": "fall-21",
+   "fall": true,
+   "detected": false,
+   "peak_vy": null,
+   "decel": null,
+   "ellipse_deg": null
+  },
+  {
+   "clip": "fall-22",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.667497243096121,
+   "decel": 6.491927613467121,
+   "ellipse_deg": 85.97798520992264
+  },
+  {
+   "clip": "fall-23",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 4.3167441937939905,
+   "decel": null,
+   "ellipse_deg": 37.29149518171806
+  },
+  {
+   "clip": "fall-24",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.6789385999640714,
+   "decel": 6.388732806448045,
+   "ellipse_deg": 87.52977324679921
+  },
+  {
+   "clip": "fall-25",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 3.4581785087737607,
+   "decel": null,
+   "ellipse_deg": 87.15119342411847
+  },
+  {
+   "clip": "fall-26",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.837042992016738,
+   "decel": 6.420551453710865,
+   "ellipse_deg": 84.3292733145361
+  },
+  {
+   "clip": "fall-27",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.4882929869411234,
+   "decel": 1.066704132138172,
+   "ellipse_deg": 71.11867148097585
+  },
+  {
+   "clip": "fall-28",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.342478256584032,
+   "decel": 3.582033607919307,
+   "ellipse_deg": 74.73966540024095
+  },
+  {
+   "clip": "fall-29",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 3.3619281276739783,
+   "decel": null,
+   "ellipse_deg": 84.69713997942354
+  },
+  {
+   "clip": "fall-30",
+   "fall": true,
+   "detected": true,
+   "peak_vy": 2.372894389330634,
+   "decel": null,
+   "ellipse_deg": 71.6306989494393
+  }
+ ],
+ "rules": {
+  "baseline": {
+   "sensitivity": 0.9333333333333333,
+   "sensitivity_ci95": [
+    0.7867618227892791,
+    0.9815233646723066
+   ],
+   "specificity": 0.825,
+   "specificity_ci95": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "threshold_median": null
+  },
+  "peak_vy": {
+   "sensitivity": 0.8693333333333334,
+   "sensitivity_ci95": [
+    0.7031831605558306,
+    0.9469043057578189
+   ],
+   "specificity": 0.874,
+   "specificity_ci95": [
+    0.7388757932976185,
+    0.9454058022645871
+   ],
+   "threshold_median": 1.3234872534700406
+  },
+  "decel": {
+   "sensitivity": 0.8688333333333333,
+   "sensitivity_ci95": [
+    0.7031831605558306,
+    0.9469043057578189
+   ],
+   "specificity": 0.860375,
+   "specificity_ci95": [
+    0.7092737396097997,
+    0.9293890829149257
+   ],
+   "threshold_median": 1.5348583042400203
+  },
+  "ellipse_deg": {
+   "sensitivity": 0.8691666666666666,
+   "sensitivity_ci95": [
+    0.7031831605558306,
+    0.9469043057578189
+   ],
+   "specificity": 0.851125,
+   "specificity_ci95": [
+    0.7092737396097997,
+    0.9293890829149257
+   ],
+   "threshold_median": 19.626563742503727
+  }
+ }
+}

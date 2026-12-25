@@ -1,0 +1,116 @@
+{
+ "tuned_on_tune_seeds": {
+  "prominence_deg": 75,
+  "min_distance_s": 1.2,
+  "min_amplitude_deg": 60
+ },
+ "config": {
+  "prominence_deg": 75,
+  "min_distance_s": 1.2,
+  "min_period_s": 0.6,
+  "max_period_s": 5.0,
+  "min_amplitude_deg": 60
+ },
+ "report_seeds": [
+  100,
+  150
+ ],
+ "synthetic": {
+  "automate": {
+   "propre": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "bruit 6°": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "aberrations 3 %": {
+    "mae": 0.0025,
+    "exact": 0.98
+   },
+   "pauses": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "partiels": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "tempo variable": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "10 % manquants": {
+    "mae": 0.0,
+    "exact": 1.0
+   }
+  },
+  "pics": {
+   "propre": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "bruit 6°": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "aberrations 3 %": {
+    "mae": 0.0625,
+    "exact": 0.52
+   },
+   "pauses": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "partiels": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "tempo variable": {
+    "mae": 0.01,
+    "exact": 0.92
+   },
+   "10 % manquants": {
+    "mae": 0.0,
+    "exact": 1.0
+   }
+  },
+  "autocorrélation": {
+   "propre": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "bruit 6°": {
+    "mae": 0.0,
+    "exact": 1.0
+   },
+   "aberrations 3 %": {
+    "mae": 0.0175,
+    "exact": 0.86
+   },
+   "pauses": {
+    "mae": 0.205,
+    "exact": 0.22
+   },
+   "partiels": {
+    "mae": 0.375,
+    "exact": 0.0
+   },
+   "tempo variable": {
+    "mae": 0.11,
+    "exact": 0.48
+   },
+   "10 % manquants": {
+    "mae": 0.0,
+    "exact": 1.0
+   }
+  }
+ },
+ "mean_mae": {
+  "automate": 0.00035714285714285714,
+  "pics": 0.010357142857142856,
+  "autocorrélation": 0.10107142857142858
+ },
+ "real": {}
+}

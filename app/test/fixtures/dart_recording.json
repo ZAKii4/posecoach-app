@@ -1,0 +1,11 @@
+{
+  "subject": "s01",
+  "exercise": "squat",
+  "view": "profil",
+  "source": "mlkit",
+  "device": "iPhone",
+  "fps": 25.0,
+  "consent": true,
+  "width": 480,
+  "height": 640
+}

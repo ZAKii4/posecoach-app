@@ -1,0 +1,73 @@
+# Videos never enter Git (privacy rule)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+*.mkv
+*.MKV
+*.m4v
+*.M4V
+*.webm
+
+# Heavy or raw data: never in Git (disk and privacy rules)
+data/raw/
+data/external/
+data/downloads/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.npy
+*.npz
+*.joblib
+*.pkl
+
+# Secrets and signing material
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.mobileprovision
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/build/
+/dist/
+
+# Experiment tracking
+mlruns/
+mlflow.db
+
+# Flutter (app/.gitignore, created by `flutter create`, covers the rest)
+app/.dart_tool/
+app/build/
+app/ios/Pods/
+app/ios/build/
+**/DerivedData/
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+
+app/ios/mlkit_bundles/
+
+# Downloaded models
+*.task
+
+# Recordings of real people: pseudonymised skeletons, still personal data (decision 2026-12-21)
+data/recordings/
+data/annotations/
+
+# Exported report and slides: regenerated with docs/export-tools/export.sh
+docs/export/
